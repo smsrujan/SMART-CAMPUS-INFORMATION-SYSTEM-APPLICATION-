@@ -1,0 +1,11 @@
+{
+    "101": {
+        "name": "Sushant",
+        "age": 19,
+        "department": "cs",
+        "courses": [],
+        "marks": [],
+        "grade": "",
+        "fee": 0
+    }
+}
